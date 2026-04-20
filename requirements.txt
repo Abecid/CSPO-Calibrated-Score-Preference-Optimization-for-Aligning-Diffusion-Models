@@ -1,0 +1,17 @@
+torch>=2.3
+torchvision>=0.18
+accelerate>=0.31
+diffusers>=0.35.0
+transformers>=4.44
+peft>=0.12
+safetensors>=0.4.3
+datasets>=2.20
+huggingface_hub>=0.24
+pillow>=10.0
+tqdm>=4.66
+numpy>=1.24
+wandb>=0.17
+protobuf>=4.25
+sentencepiece>=0.2
+scipy>=1.11
+scikit-learn>=1.3
